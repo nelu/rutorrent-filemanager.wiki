@@ -6,9 +6,9 @@ Its important that this variable is properly including the TRAILING /, the defau
 which is not ideal in most cases, since rtorrent SHOULD NOT BE RUN AS ROOT! 
 
 #### Debug support
-This will log all debug information (rtorrent commands) in ``$log_file`` configured in rtorrent ``config.php`` and and on the UI it will:
--enable debug messages in the javascript console
--disable twigjs template cache - useful when working on views
+This will log all debug information (rtorrent commands) in ``$log_file`` configured in rtorrent ``config.php`` and on the js side it will:
+* enable debug messages in the javascript console
+* disable twigjs template cache - useful when working on views
 
 Enble debug mode by setting ``$config['debug']`` to ``true``. 
 ```php
