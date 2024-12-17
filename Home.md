@@ -54,4 +54,12 @@ $pathToExternals['7zip']
         'bin' =>'7zip',
 ```
 
+#### Unicode support
+Right now most of rTorrent instances do not support full utf8 unicode characters like emoji 
 
+To workaround this limitation, the config option ``$config['unicode_emoji_fix']`` comes in handy, by using the rTask plugin to run all commands as rTorrent user, the tradeoff comes with a performance decrease in the execution times, since this a slower approach than the one used in filemanager.
+
+Right now its enabled by default till a newer rTorrent will be adopted by most distros, which will include this fix: https://github.com/rakshasa/rtorrent/pull/1309 - You can disable this workaround by setting its value to ``false``
+```
+$config['unicode_emoji_fix'] = true;
+```
