@@ -1,5 +1,6 @@
 Filemanager offers the posibility to create and to verify checksum file hashes using its interface allowing multiple file hashing algorithms (configurable) to be used.
 
+## Configuration
 By default only 2 algorithms are enabled in the [plugin configuration](https://github.com/nelu/rutorrent-filemanager/wiki#file-checksum):
 - CRC32 aka SFV
 - SHA256
