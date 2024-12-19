@@ -65,6 +65,15 @@ $pathToExternals['7zip']
         'bin' =>'7zip',
 ```
 
+#### File Checksum
+Enables specific algos with its file extension
+```php
+// see what 7zip i supports for hashers
+$config['checksumExtensions'] = [
+    "CRC32" => 'sfv',
+    "SHA256" => 'sha256sum'
+];
+```
 #### Unicode support
 Right now most of rTorrent instances do not support full utf8 unicode characters like emoji 
 
