@@ -49,7 +49,8 @@ Codecs:
 ```
 
 ## Create archive
-Creating an archive in multiple formats can be easily done by selecting the desired files and folders, right click `Create > Create Archive`
+Creating an archive in multiple formats can be easily done by selecting the desired files and folders, right click `Create > Create Archive`.
+
 ![image](https://github.com/user-attachments/assets/d6de0c85-8081-4c11-944d-f795784e7355)
 ![image](https://github.com/user-attachments/assets/215bac66-b9e3-43bb-b9f9-d6c6d6328d01)
 ![image](https://github.com/user-attachments/assets/1e98666b-a725-48f1-a79a-0c4f241008d2)
