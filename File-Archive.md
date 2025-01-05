@@ -62,6 +62,7 @@ Archive extraction is enabled for files matching ``` $config['fileExtractExtensi
 
 ![image](https://github.com/user-attachments/assets/413014af-147b-4cd0-b457-fc4311d64f47)
 ![image](https://github.com/user-attachments/assets/ee6dd220-eed0-43d3-ba0d-87464e00074d)
+![image](https://github.com/user-attachments/assets/2cf8e97a-a74e-4d14-a6f7-e640a956c28e)
 ![image](https://github.com/user-attachments/assets/f4334bb7-b685-4cbf-923f-dd59afe6a179)
 ![image](https://github.com/user-attachments/assets/60fb20dc-f019-4c29-82c1-2107d9c6d18b)
 
