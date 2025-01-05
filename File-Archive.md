@@ -68,7 +68,7 @@ Archive extraction is enabled for files matching ``` $config['fileExtractExtensi
 
 
 ## List archive
-This feature is available in the Extract dialog for a single archive file, by using the list button.
+This feature is available in the Extract dialog for a single archive file, by using the browse button.
 
 ![image](https://github.com/user-attachments/assets/66ecd204-3da0-4148-9cb2-1897ad70b456)
 
