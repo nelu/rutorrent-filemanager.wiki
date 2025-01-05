@@ -1,6 +1,6 @@
 Creating, extracting and listing archive files is available as a context menu option for a single/multiple files, directly from the `File Manager` tab or the `Files` tab. It also features support for password protection, multiple pass archiving like tar.gz .tar.bz, etc.
 
-While the arhive extraction is handled entirely by 7zip (7zip-rar package is recommended to extract rar files), archive creation on the other hand uses 7zip for most archive formats but requires rar/rarlinux installed for creating rar archives.
+While the archive extraction is handled entirely by 7zip (7zip-rar package is recommended to extract rar files), archive creation on the other hand uses 7zip for most archive formats but requires rar/rarlinux installed for creating rar archives.
 
 ## Configuration
 Information on the settings available for archive creation and extraction, along with the supported formats can be found on the [plugin configuration page](https://github.com/nelu/rutorrent-filemanager/wiki#archives).
@@ -58,7 +58,7 @@ Creating an archive in multiple formats can be easily done by selecting the desi
 
 
 ## Extract archives
-Archive extraction is enabled for files matching ``` $config['fileExtractExtensions'] ``` variable in `conf.php`. Multiple archives can be selected at once, but the used Settings must apply to all of them ( ex: same password )
+Archive extraction is enabled for files matching ``` $config['fileExtractExtensions'] ``` variable in `conf.php`. Multiple archives can be selected at once, but the used Options must apply to all of them ( ex: same password )
 
 ![image](https://github.com/user-attachments/assets/413014af-147b-4cd0-b457-fc4311d64f47)
 ![image](https://github.com/user-attachments/assets/ee6dd220-eed0-43d3-ba0d-87464e00074d)
