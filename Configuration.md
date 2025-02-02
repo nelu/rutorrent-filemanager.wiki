@@ -2,6 +2,15 @@ The plugin runs jailed inside the path configured in ```$topDirectory``` variabl
 Its important that this variable is properly including the TRAILING /, the default is ```'/'```, meaning the root filesystem.
 which is not ideal in most cases, since rtorrent SHOULD NOT BE RUN AS ROOT! 
 
+
+#### Downloads directory
+rTorrent downloads directory in rtorrent.rc and $topDirectory in ruTorrent config should be the same for the plugin to work properly
+
+See the following config samples:
+- [rtorrent.rc](https://github.com/nelu/rutorrent-dock/blob/master/src/build/rtorrent.conf)
+- [$topDirectory](https://github.com/nelu/rutorrent-dock/blob/a23c414b7ff8a91d91ec96f07faba5b08002b7d5/src/build/config.php#L36) with env value [/data/downloads](https://github.com/nelu/rutorrent-dock/blob/a23c414b7ff8a91d91ec96f07faba5b08002b7d5/config/app.env#L2): 
+
+
 #### Debug support
 This will log all debug information (rtorrent commands) in ``$log_file`` configured in rtorrent ``config.php`` and on the js side it will:
 * enable debug messages in the javascript console
